@@ -31,9 +31,9 @@ jobs:
           text = html.read_text(encoding='utf-8')
           patched = text
           if a:
-              patched = patched.replace('<!-- c6e0af2c86b4099c51a27c502cbca0ac85 -->', a)
+              patched = patched.replace('<!-- de73d85dd96b3a61b2d37c84a385bfa4 -->', a)
           if b:
-              patched = patched.replace('<!--  -->', b)
+              patched = patched.replace('<!-- a671bf854f1478876968479e0c9dd2 -->', b)
           if patched == text and (a or b):
               sys.exit(1)
           if patched != text:
